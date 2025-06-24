@@ -1,0 +1,14 @@
+[package]
+authors = ["Michael Gurlitz <michael@gurlitz.org>"]
+edition = "2021"
+# If you change the name here, you must also do it in flake.nix (and run `cargo generate-lockfile` afterwards)
+name = "sway-isactive"
+description = "A daemon that monitors Sway window manager state via Redis."
+version = "1.0.0"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+libc = "*"
+redis = { version = "*", features = ["tokio-comp"] }
+tokio = { version = "*", features = ["full"] }
